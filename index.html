@@ -35,10 +35,10 @@
   <nav aria-label="Sections">
     <a href="#story">Story</a>
     <a href="#shelf">Shelf</a>
-    <a href="#buy">Buy</a>
+    <a href="#buy" data-ca hidden>Buy</a>
     <a href="#faq">Questions</a>
   </nav>
-  <button class="btn btn-amber" type="button" data-copy>Copy CA</button>
+  <button class="btn btn-amber" type="button" data-copy data-ca hidden>Copy CA</button>
 </header>
 
 <main id="top">
@@ -53,12 +53,11 @@
       <a class="btn btn-black" href="#story">Read his record</a>
     </div>
 
-    <div class="hero-ca">
+    <div class="hero-ca" data-ca hidden>
       <h2>Contract address, Solana</h2>
-      <!-- CONTRACT ADDRESS: change it here and nowhere else -->
-      <code id="ca">xxxxxxxxxxxxxxxxxxxxxxxxxxx</code>
+      <code id="ca"></code>
       <button class="btn btn-amber" type="button" data-copy>Copy CA</button>
-      <a class="btn btn-line" data-swap hidden rel="noopener" target="_blank">Buy $ZATE</a>
+      <a class="btn btn-line" data-swap rel="noopener" target="_blank">Buy $ZATE</a>
     </div>
   </section>
 
@@ -156,14 +155,14 @@
     <button class="btn btn-black" id="shelf-reset" type="button" hidden>Put it all back</button>
   </section>
 
-  <section class="buy" id="buy">
+  <section class="buy" id="buy" data-ca hidden>
     <h2>How to get some</h2>
     <ol>
       <li><h3>Get a Solana wallet</h3><p>Phantom, Solflare, whichever you already trust. Write the recovery phrase on paper and keep it away from ledges.</p></li>
       <li><h3>Put some SOL in it</h3><p>An amount you'd be fine watching a cat push off a table.</p></li>
       <li><h3>Swap it for $ZATE</h3><p>Paste the contract address into your swap and check every character. Other masked cats are not this masked cat.</p>
         <button class="btn btn-black" type="button" data-copy>Copy CA</button>
-        <a class="btn btn-outline" data-swap hidden rel="noopener" target="_blank">Buy $ZATE</a></li>
+        <a class="btn btn-outline" data-swap rel="noopener" target="_blank">Buy $ZATE</a></li>
     </ol>
   </section>
 

@@ -3,8 +3,16 @@
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* Contract address: read from #ca in index.html */
-  const ca = $('#ca').textContent.trim();
+  /* Contract address. Paste the real one between the quotes when it exists.
+     While it is empty, everything marked data-ca (address box, copy and buy
+     buttons, the whole buy section) stays off the page. */
+  const ca = '';
+  const live = /^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(ca);
+  if (live) {
+    $('#ca').textContent = ca;
+    $$('[data-ca]').forEach((el) => { el.hidden = false; });
+    $$('[data-swap]').forEach((a) => { a.href = 'https://jup.ag/tokens/' + ca; });
+  }
   const toast = $('#toast');
   let toastTimer;
   const say = (text) => {
@@ -22,10 +30,6 @@
       say('Select the address and copy it by hand.');
     }
   }));
-  // Buy buttons appear by themselves once a real Solana address is in place
-  if (/^[1-9A-HJ-NP-Za-km-z]{32,44}$/.test(ca) && !/^x+$/.test(ca)) {
-    $$('[data-swap]').forEach((a) => { a.href = 'https://jup.ag/tokens/' + ca; a.hidden = false; });
-  }
 
   /* Nine lives in the nav, spent as you scroll past each one */
   const meter = $('#lives-meter');
