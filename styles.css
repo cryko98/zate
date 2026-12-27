@@ -73,6 +73,7 @@ p { text-wrap: pretty; }
 .record li { counter-increment: life; display: grid; grid-template-columns: auto 1fr; column-gap: clamp(14px, 1.8vw, 28px); align-content: start; }
 .record li:nth-child(even) { transform: translateY(clamp(60px, 9vw, 140px)); }
 .record img { grid-column: 1 / -1; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; background: var(--amber); border-radius: 22px; margin-bottom: 22px; }
+.record [data-life="8"] img { background: none; }
 .record li::before { content: counter(life); order: 1; grid-row: 2 / span 3; font-weight: 1000; font-size: clamp(4rem, 7.5vw, 7.5rem); line-height: .8; letter-spacing: -.05em; color: var(--amber); }
 .record h3, .record p { grid-column: 2; max-width: 44ch; }
 .record h3 { grid-row: 2; }
