@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ZATE | The cat that robbed the dog</title>
+  <meta name="description" content="Doge became Zoge. Cate became ZATE. A masked cat with one life left, on Solana.">
+  <meta name="theme-color" content="#FEB302">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="ZATE | The cat that robbed the dog">
+  <meta property="og:description" content="Nine lives. Eight already spent. The last one is on Solana.">
+  <!-- Once the site has a domain, change this to the full address: https://DOMAIN/assets/og.jpg -->
+  <meta property="og:image" content="assets/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" as="font" type="font/woff2" href="assets/nunito.woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/zate.webp">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#story">Skip to the story</a>
+
+<svg width="0" height="0" class="defs" aria-hidden="true">
+  <symbol id="mask" viewBox="0 0 64 32">
+    <path fill="currentColor" fill-rule="evenodd" d="M1 14C3 4 14 2 24 6c4 1 6 1 10 0C40 3 46 5 48 13l12-9q4-2 3 3l-5 9 5 9q1 5-3 3l-12-8c-3 8-13 10-19 4-3-3-6-3-9 0C13 30 2 26 1 14Zm7 1c1 5 10 5 12 0-3-6-10-6-12 0Zm20 0c2 5 11 5 12 0-2-6-9-6-12 0Z"/>
+  </symbol>
+</svg>
+
+<header class="nav">
+  <a class="brand" href="#top" aria-label="ZATE, back to top">
+    <img src="assets/favicon.png" alt="" width="36" height="36"><span>ZATE</span>
+  </a>
+  <div class="lives" id="lives-meter" role="img" aria-label="Nine lives, eight used"></div>
+  <nav aria-label="Sections">
+    <a href="#story">Story</a>
+    <a href="#shelf">Shelf</a>
+    <a href="#buy">Buy</a>
+    <a href="#faq">Questions</a>
+  </nav>
+  <button class="btn btn-amber" type="button" data-copy>Copy CA</button>
+</header>
+
+<main id="top">
+  <section class="hero" id="hero">
+    <h1 class="word">ZATE</h1>
+    <img class="cat" id="cat" src="assets/zate.webp" width="1134" height="1144" alt="ZATE, an orange tabby in a black bandit mask, eyes shut, extremely pleased with himself">
+    <span class="laser" id="laser" aria-hidden="true"></span>
+
+    <div class="hero-copy">
+      <p class="tagline">The dog wore a mask.<br>The cat took it.</p>
+      <p>He keeps his eyes shut because if he can't see you, you can't see him. It has worked so far.</p>
+      <a class="btn btn-black" href="#story">Read his record</a>
+    </div>
+
+    <div class="hero-ca">
+      <h2>Contract address, Solana</h2>
+      <!-- CONTRACT ADDRESS: change it here and nowhere else -->
+      <code id="ca">xxxxxxxxxxxxxxxxxxxxxxxxxxx</code>
+      <button class="btn btn-amber" type="button" data-copy>Copy CA</button>
+      <a class="btn btn-line" data-swap hidden rel="noopener" target="_blank">Buy $ZATE</a>
+    </div>
+  </section>
+
+  <section class="names" aria-label="Where the name comes from">
+    <p class="swap"><span class="old"><s>D</s>OGE</span><span class="to">put on a mask and became</span><span class="new">ZOGE</span></p>
+    <p class="swap"><span class="old"><s>C</s>ATE</span><span class="to">waited until he fell asleep</span><span class="new hot">ZATE</span></p>
+    <p class="names-note">Cate was a perfectly normal cat with a perfectly normal C. Then the dog next door got a mask, a Z and a lot of attention. The dog also got sleepy around two. Cate left that house with the mask on his face and the Z on his name, and he has never explained either.</p>
+  </section>
+
+  <section class="story" id="story">
+    <header>
+      <h2>Cats get nine lives.<br>He's used eight.</h2>
+      <p>This is where they went.</p>
+    </header>
+    <ol class="record">
+      <li data-life="1">
+        <img src="assets/scenes/life-1.jpg" width="1200" height="800" loading="lazy" alt="ZATE tiptoes away from a sleeping Shiba Inu, wearing the dog's mask">
+        <h3>The mask</h3>
+        <p>A dog had a mask and a nap booked for two o'clock. By ten past two he only had the nap.</p>
+        <p class="lost">Lost to static off the rug</p>
+      </li>
+      <li data-life="2">
+        <img src="assets/scenes/life-2.jpg" width="1200" height="800" loading="lazy" alt="ZATE walks out of a fish market dragging a fish bigger than he is">
+        <h3>The fish job</h3>
+        <p>The plan was one sardine. He walked out with something that outweighed him and told the stall owner it was his cousin.</p>
+        <p class="lost">Lost to the cousin</p>
+      </li>
+      <li data-life="3">
+        <img src="assets/scenes/life-3.jpg" width="1200" height="800" loading="lazy" alt="ZATE pushes a coffee mug off the table in a police interrogation room">
+        <h3>The mug</h3>
+        <p>They questioned him for six hours and he never said a word. Then he pushed the detective's coffee off the table, slowly, so everyone could follow.</p>
+        <p class="lost">Lost to the detective</p>
+      </li>
+      <li data-life="4">
+        <img src="assets/scenes/life-4.jpg" width="1200" height="800" loading="lazy" alt="ZATE leaps at a red laser beam in a museum, ignoring the gold fish statue">
+        <h3>The lasers</h3>
+        <p>The museum put forty lasers around a solid gold fish. It was the best evening of his life. He never got to the fish.</p>
+        <p class="lost">Lost to laser thirty-nine</p>
+      </li>
+      <li data-life="5">
+        <img src="assets/scenes/life-5.jpg" width="1200" height="800" loading="lazy" alt="ZATE sits in a small cardboard box in the middle of a bank vault full of gold">
+        <h3>The box</h3>
+        <p>Four months to plan the vault, eleven seconds to open it. Then it turned out somebody had left a box in there.</p>
+        <p class="lost">Lost to closing time</p>
+      </li>
+      <li data-life="6">
+        <img src="assets/scenes/life-6.jpg" width="1200" height="800" loading="lazy" alt="Five cats in a police lineup, only ZATE is wearing a mask">
+        <h3>The lineup</h3>
+        <p>Five cats against a wall, one of them in a mask. The witness asked for more time.</p>
+        <p class="lost">Lost to laughing</p>
+      </li>
+      <li data-life="7">
+        <img src="assets/scenes/life-7.jpg" width="1200" height="800" loading="lazy" alt="ZATE escapes down a hallway riding a robot vacuum with banknotes flying behind him">
+        <h3>The getaway</h3>
+        <p>Every crew needs a driver. His did one mile an hour and stopped to clean under the sofa.</p>
+        <p class="lost">Lost to the stairs</p>
+      </li>
+      <li data-life="8">
+        <img src="assets/scenes/life-8.jpg" width="1200" height="800" loading="lazy" alt="ZATE asleep on a glowing laptop keyboard at night, one paw on a key">
+        <h3>The launch</h3>
+        <p>He lay down on a laptop because it was warm. Eleven minutes later there was a token on Solana. Nobody has told him.</p>
+        <p class="lost">Lost to low battery</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="ninth" data-life="9">
+    <img src="assets/zate-arms.webp" width="405" height="426" loading="lazy" alt="ZATE with his arms crossed">
+    <div>
+      <h2>The ninth one is $ZATE.</h2>
+      <p>He has one life left and no intention of being careful with it. There's no partner on this job and nothing hidden in the back room. It's a cat, a stolen mask and whatever happens next.</p>
+    </div>
+  </section>
+
+  <section class="shelf-section" id="shelf">
+    <header>
+      <h2>Please don't touch the shelf</h2>
+      <p id="shelf-says" aria-live="polite">Some important things are kept up here.</p>
+    </header>
+    <div class="shelf" id="shelf-stage">
+      <button type="button" data-say="That was the roadmap. It had one step and he's done it." aria-label="Knock off the roadmap">
+        <svg viewBox="0 0 90 130"><rect x="24" y="10" width="42" height="116" rx="8" fill="#fff" stroke="#0c0c0c" stroke-width="5"/><ellipse cx="45" cy="14" rx="21" ry="8" fill="#fff" stroke="#0c0c0c" stroke-width="5"/><path d="M22 66h46v14H22z" fill="#e5322d" stroke="#0c0c0c" stroke-width="5"/></svg><span>Roadmap</span></button>
+      <button type="button" data-say="The mug again. He'd like it known he has a type." aria-label="Knock off the mug">
+        <svg viewBox="0 0 120 130"><path d="M84 62c34-6 34 44 0 38" fill="none" stroke="#0c0c0c" stroke-width="11"/><path d="M16 44h70v66q0 16-16 16H32q-16 0-16-16z" fill="#0c0c0c"/><path d="M36 32q-8-10 0-20M56 32q-8-10 0-20" fill="none" stroke="#0c0c0c" stroke-width="5" stroke-linecap="round"/></svg><span>Mug</span></button>
+      <button type="button" data-say="Good Boy of the Year. It wasn't his to begin with." aria-label="Knock off the dog's trophy">
+        <svg viewBox="0 0 120 150"><path d="M30 22C2 18 6 66 40 66M90 22c28-4 24 44-10 44" fill="none" stroke="#0c0c0c" stroke-width="7"/><path d="M28 10h64q0 74-32 78-32-4-32-78z" fill="#fff" stroke="#0c0c0c" stroke-width="5"/><path d="M54 86h12v26H54z" fill="#0c0c0c"/><rect x="28" y="110" width="64" height="36" rx="5" fill="#0c0c0c"/><path d="m60 26 6 13 14 1-11 9 4 14-13-8-13 8 4-14-11-9 14-1z" fill="#0c0c0c"/></svg><span>Dog's trophy</span></button>
+      <button type="button" data-say="The whitepaper. Every page was blank, so nothing is lost." aria-label="Knock off the whitepaper">
+        <svg viewBox="0 0 120 130"><g fill="#fff" stroke="#0c0c0c" stroke-width="5" stroke-linejoin="round"><path d="M10 108h100v18H10z"/><path d="M16 90h96v18H16z"/><path d="M8 72h98v18H8z"/><path d="M14 54h96v18H14z"/></g></svg><span>Whitepaper</span></button>
+      <button type="button" data-say="The alarm clock. Nobody gets up before noon now." aria-label="Knock off the alarm clock">
+        <svg viewBox="0 0 120 140"><path d="M34 118 22 136M86 118l12 18" stroke="#0c0c0c" stroke-width="9" stroke-linecap="round"/><path d="M12 42a22 22 0 0 1 32-24zM108 42a22 22 0 0 0-32-24z" fill="#0c0c0c"/><circle cx="60" cy="78" r="46" fill="#fff" stroke="#0c0c0c" stroke-width="7"/><path d="M60 48v30l20 12" fill="none" stroke="#0c0c0c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Alarm clock</span></button>
+      <button type="button" data-say="The plant. It had been looking at him." aria-label="Knock off the plant">
+        <svg viewBox="0 0 120 170"><path d="M60 110C20 100 8 66 14 40c30 8 46 34 46 70zM60 110c0-50 12-80 30-100 18 26 14 74-30 100zM60 110c10-28 28-42 52-42-4 28-22 42-52 42z" fill="#0c0c0c"/><path d="M24 106h72l-10 60H34z" fill="#e5322d" stroke="#0c0c0c" stroke-width="5" stroke-linejoin="round"/></svg><span>Plant</span></button>
+      <div class="plank" aria-hidden="true"></div>
+    </div>
+    <button class="btn btn-black" id="shelf-reset" type="button" hidden>Put it all back</button>
+  </section>
+
+  <section class="buy" id="buy">
+    <h2>How to get some</h2>
+    <ol>
+      <li><h3>Get a Solana wallet</h3><p>Phantom, Solflare, whichever you already trust. Write the recovery phrase on paper and keep it away from ledges.</p></li>
+      <li><h3>Put some SOL in it</h3><p>An amount you'd be fine watching a cat push off a table.</p></li>
+      <li><h3>Swap it for $ZATE</h3><p>Paste the contract address into your swap and check every character. Other masked cats are not this masked cat.</p>
+        <button class="btn btn-black" type="button" data-copy>Copy CA</button>
+        <a class="btn btn-outline" data-swap hidden rel="noopener" target="_blank">Buy $ZATE</a></li>
+    </ol>
+  </section>
+
+  <section class="faq" id="faq">
+    <h2>Questions he slept through</h2>
+    <div>
+      <details><summary>Do I earn anything for holding?</summary><p>No. There are no rewards, no payouts and no second coin attached. It's a memecoin with a cat on it.</p></details>
+      <details><summary>Is this the same thing as Zoge?</summary><p>No. Separate coin, separate animal. They share a mask in the sense that one of them had it first.</p></details>
+      <details><summary>Is he giving the mask back?</summary><p>What mask?</p></details>
+      <details><summary>Has anyone seen his eyes open?</summary><p>One person, during the laser incident. They described it as "a lot".</p></details>
+      <details><summary>What happens after the ninth life?</summary><p>He hasn't counted. Please don't bring it up.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <img src="assets/banner.webp" width="1280" height="426" loading="lazy" alt="$ZATE">
+  <p>$ZATE is a memecoin made for fun. It has no intrinsic value and promises no return, and its price can go to zero. Nothing here is financial advice. Not affiliated with Zoge, Cate, Doge or any dog.</p>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
